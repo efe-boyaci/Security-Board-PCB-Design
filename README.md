@@ -31,12 +31,10 @@ Following standard PCB development stages in **Altium Designer**, the completed 
 ---
 
 ## Pending Steps & Planned Design Improvements
-If continued toward fabrication, the following engineering tasks are required to finalize the board:
-
-* **Full Signal & Power Routing:** Complete remaining unrouted connections (*ratsnest*), prioritizing high-current switching loops, relay traces, and ground plane stitching.
-* **High-Voltage Creepage & Clearance:** Enforce proper isolation spacing and physical separation barriers between the mains/rectifier section and low-voltage digital logic.
-* **RF / Antenna Keep-Out Optimization:** Relocate or orient the `ESP32-WROOM-32` module near the board edge with a copper-free keep-out zone beneath the antenna to prevent signal attenuation.
-* **Mechanical & DFM Cleanup:** Finalize placement of off-board components (`R21`, `R22`, `C?`), add mounting holes, resolve silkscreen overlaps, and run full Design Rule Checks (DRC) prior to Gerber export.
+If this design were to be continued toward production, the remaining steps would be:
+* **Routing & Copper Pour:** Complete the unrouted connections (*ratsnest*) on the board, add necessary vias, and apply the ground copper pour.
+* **Placement & Label Cleanup:** Move the components sitting outside the board outline onto the board and clean up overlapping component labels (*silkscreen*).
+* **Final Checks:** Run Design Rule Checks (DRC) and generate Gerber/manufacturing files.
 
 ---
 
