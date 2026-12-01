@@ -6,7 +6,7 @@
 ![Tool](https://img.shields.io/badge/EDA%20Tool-Altium%20Designer-blue)
 
 ## Overview
-This repository presents a multi-block embedded control and power switching PCB developed during my 1-month Hardware R&D internship at **ASSAN Elektronik** (Jan–Feb 2025). The board integrates microcontroller-based logic (**STM32F103C8T6**), wireless connectivity (**ESP32-WROOM-32**), relay switching outputs, AC/DC power conditioning, and a detachable/isolated sensor sub-section.
+This repository presents a multi-block embedded control and power switching PCB developed during my 1-month Hardware R&D internship at **DMY Elektronik** (Jan–Feb 2025). The board integrates microcontroller-based logic (**STM32F103C8T6**), wireless connectivity (**ESP32-WROOM-32**), relay switching outputs, AC/DC power conditioning, and a detachable/isolated sensor sub-section.
 
 > **Project Scope & Current State:** This work represents an initial hardware design and component placement draft. Due to the 20-working-day internship schedule (which also included separate power electronics simulation tasks) and the lack of an active Altium Designer license after the internship ended, the final PCB routing, DRC/DFM cleanup, and fabrication output generation were not completed.
 
@@ -16,7 +16,7 @@ This repository presents a multi-block embedded control and power switching PCB 
 
 | 2D PCB Layout (Pre-Routing / Ratsnest) | 3D Component Placement & STEP Integration |
 | :---: | :---: |
-| ![2D Layout](assets/pcb_2d_layout.png) | ![3D View](assets/pcb_3d_view.png) |
+| ![2D Layout](https://github.com/efe-boyaci/Security-Board-PCB-Design/blob/f8efaf78d15cfd2aced1d90b0d8a2f8b2734c2c2/docs/2D%20PCB%20Layout) | ![3D View]([assets/pcb_3d_view.png](https://github.com/efe-boyaci/Security-Board-PCB-Design/blob/f8efaf78d15cfd2aced1d90b0d8a2f8b2734c2c2/docs/3D%20PCB%20View.png)) |
 
 ---
 
