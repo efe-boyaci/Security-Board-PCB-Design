@@ -42,7 +42,7 @@ If continued toward fabrication, the following engineering tasks are required to
 
 ## Repository Structure
 ```text
-├── 3D step models
-├── PCB File
-├── Docs
+├── 3D step models       # 3D step models for used components
+├── PCB File             # Altium PCB document and Altium schematic
+├── Docs                 # 2D board layout and 3D board render pictures
 └── README.md
