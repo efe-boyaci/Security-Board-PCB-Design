@@ -16,7 +16,7 @@ This repository presents a multi-block embedded control and power switching PCB 
 
 | 2D PCB Layout (Pre-Routing / Ratsnest) | 3D Component Placement & STEP Integration |
 | :---: | :---: |
-| ![2D Layout](https://github.com/efe-boyaci/Security-Board-PCB-Design/blob/f8efaf78d15cfd2aced1d90b0d8a2f8b2734c2c2/docs/2D%20PCB%20Layout) | ![3D View]([assets/pcb_3d_view.png](https://github.com/efe-boyaci/Security-Board-PCB-Design/blob/f8efaf78d15cfd2aced1d90b0d8a2f8b2734c2c2/docs/3D%20PCB%20View.png)) |
+| ![2D Layout](https://github.com/efe-boyaci/Security-Board-PCB-Design/blob/f8efaf78d15cfd2aced1d90b0d8a2f8b2734c2c2/docs/2D%20PCB%20Layout) | ![3D View](https://github.com/efe-boyaci/Security-Board-PCB-Design/blob/f8efaf78d15cfd2aced1d90b0d8a2f8b2734c2c2/docs/3D%20PCB%20View.png) |
 
 ---
 
