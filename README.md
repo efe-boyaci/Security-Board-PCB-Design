@@ -42,7 +42,7 @@ If continued toward fabrication, the following engineering tasks are required to
 
 ## Repository Structure
 ```text
-├── assets/
-│   ├── pcb_2d_layout.png      # 2D board layout showing functional block placement
-│   └── pcb_3d_view.png        # 3D render with integrated component STEP models
+├── 3D step models
+├── PCB File
+├── Docs
 └── README.md
