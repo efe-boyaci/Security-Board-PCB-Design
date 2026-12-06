@@ -1,5 +1,3 @@
-# Security Board PCB Design
-
 # Embedded Control & Power Interface PCB Design (Altium Designer)
 
 ![Project Status](https://img.shields.io/badge/Status-Component%20Placement%20%26%20Pre--Routing-yellow)
